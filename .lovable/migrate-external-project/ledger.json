@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "TanStack Start, React, Tailwind; original learning and family routes",
+    "outcome": "preserve",
+    "status": "imported",
+    "next_action": "Original Learnly screens and design imported; route matching tests pass. Signed-in visual checks await user sign-in."
+  },
+  {
+    "capability": "schema",
+    "source": "Supabase persistence; base parents and children schema absent",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "Eleven Cloud tables applied; grants, ownership policies, and RLS queried successfully."
+  },
+  {
+    "capability": "records",
+    "source": "No application record exports in archive",
+    "outcome": "migrate",
+    "status": "deferred",
+    "next_action": "Skipped for now at user request; resume import only when requested."
+  },
+  {
+    "capability": "auth identities",
+    "source": "Supabase email/password users; no user export",
+    "outcome": "migrate",
+    "status": "deferred",
+    "next_action": "Skipped for now at user request; resume import only when requested."
+  },
+  {
+    "capability": "authorization",
+    "source": "Parent-owned child and learning data policies",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Ownership policies verified in SQL; real cross-account isolation and CRUD await user sign-in because test account creation was declined."
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Bundled dashboard reference images and favicon; no storage SDK calls",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "Original favicon preserved. Nine dashboard images are unused reference screenshots, not app media; no source image references were omitted."
+  },
+  {
+    "capability": "external providers",
+    "source": "Direct Gemini 2.5 Flash API",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Gemini 2.5 Flash preserved in authenticated server logic; live verification waits for GEMINI_API_KEY, secure form declined."
+  },
+  {
+    "capability": "public endpoints",
+    "source": "learnly-agent authenticated POST endpoint",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Equivalent /api/public/learnly-agent deployed and unsigned requests verified as 401. Original external caller URLs, if any, need cutover; authenticated call awaits sign-in."
+  },
+  {
+    "capability": "callbacks",
+    "source": "Email confirmation and password recovery on /login",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Sign-up and recovery forms verified; real email confirmation and recovery await user email interaction."
+  },
+  {
+    "capability": "webhooks",
+    "source": "No webhook call sites detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "schedules",
+    "source": "No cron or background schedules detected",
+    "outcome": "not applicable",
+    "status": "verified",
+    "next_action": "None"
+  },
+  {
+    "capability": "secrets",
+    "source": "GEMINI_API_KEY required; source runtime Supabase variables replaced",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Existing GEMINI_API_KEY still needed; secure form declined, no key stored."
+  },
+  {
+    "capability": "cutover",
+    "source": "No production domain or external callback URLs supplied",
+    "outcome": "pending",
+    "status": "pending",
+    "next_action": "Publish and configure email redirect URLs"
+  },
+  {
+    "capability": "verification",
+    "source": "Existing unit and UI tests present",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "279 tests pass and latest build OK. Browser checks cover sign-in, sign-up/recovery forms, private redirects, phone layout, and unsigned endpoint rejection. Signed-in CRUD, exports, account isolation, and live Gemini remain unverified after test account/key requests were declined."
+  }
+]
